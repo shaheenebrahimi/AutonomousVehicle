@@ -1,0 +1,4 @@
+/lane_detection/data_lane_segmentation/
+/lane_detection/data/
+__pycache__/
+.vs/
